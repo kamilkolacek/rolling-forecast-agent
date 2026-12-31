@@ -1,0 +1,9 @@
+step,label,revenue,cost_of_revenue,gross_profit,opex,operating_income,change_in_operating_income
+0,"RF Oct-26, Dec-2026 to Oct-2027",251345815,46272437,205073378,159985722,45087656,
+1,FX: UK01 and CA01 payroll at the Nov-30 rate instead of Oct-31 (GBP and CAD amounts unchanged),251345815,46266619,205079196,159918711,45160485,72829
+2,"Nov actuals, roster and requisition dates (Oct drivers)",251991291,46351527,205639764,159755510,45884254,723769
+3,"Churn, expansion, contraction and AE productivity to trailing six months, C00101 excluded (N-01)",252114910,46366454,205748456,159587031,46161425,277171
+4,R&D hires start one month later (N-03),252114910,46366454,205748456,159163665,46584791,423366
+5,Fall customer event moves from November to October (N-04),252114910,46366454,205748456,160511826,45236630,-1348161
+6,Bad debt reserve for C00327 in December (N-06),252114910,46366454,205748456,160876668,44871788,-364842
+7,"RF Nov-26, same 11 months",252114910,46366454,205748456,160876668,44871788,-215868

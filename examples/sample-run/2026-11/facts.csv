@@ -1,0 +1,28 @@
+fact,kind,value
+"SALES headcount, end of month, actual",count,185
+"SALES headcount, end of month, budget",count,179
+"MKT headcount, end of month, actual",count,58
+"MKT headcount, end of month, budget",count,59
+"CS headcount, end of month, actual",count,117
+"CS headcount, end of month, budget",count,114
+"RND headcount, end of month, actual",count,283
+"RND headcount, end of month, budget",count,311
+"GA headcount, end of month, actual",count,87
+"GA headcount, end of month, budget",count,87
+"Ramped AEs, actual",count,79
+"Ramped AEs, budget",count,80
+"CHURN_RATE, prior forecast",rate,0.006
+"CHURN_RATE, new forecast",rate,0.0054
+"EXPANSION_RATE, prior forecast",rate,0.013
+"EXPANSION_RATE, new forecast",rate,0.0133
+"CONTRACTION_RATE, prior forecast",rate,0.0001
+"CONTRACTION_RATE, new forecast",rate,0.0
+"CHURN_RATE, FY26 budget average",rate,0.0052
+"EXPANSION_RATE, FY26 budget average",rate,0.0135
+N-01 amount,amount,1046917
+N-02 amount,amount,477310
+N-05 amount,amount,4037049
+N-06 amount,amount,364842
+N-08 amount,amount,190328
+"CAD rate, new forecast",amount,0.672103
+"GBP rate, new forecast",amount,1.128126

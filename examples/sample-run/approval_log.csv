@@ -1,0 +1,20 @@
+approval_id,approved_at,approved_by,item_type,item_id,what,decision,note
+D-0001,2026-12-31T19:00:38Z,Demo Reviewer,driver proposal,P-01,CHURN_RATE 0.006 -> 0.0054,approve,"sample review: N-02 rejected, it would double count December deals"
+D-0002,2026-12-31T19:00:38Z,Demo Reviewer,driver proposal,P-02,EXPANSION_RATE 0.013 -> 0.0133,approve,"sample review: N-02 rejected, it would double count December deals"
+D-0003,2026-12-31T19:00:38Z,Demo Reviewer,driver proposal,P-03,CONTRACTION_RATE 0.0001 -> 0.0,approve,"sample review: N-02 rejected, it would double count December deals"
+D-0004,2026-12-31T19:00:38Z,Demo Reviewer,driver proposal,P-04,NEW_ARR_PER_RAMPED_AE 15000 -> 12000,approve,"sample review: N-02 rejected, it would double count December deals"
+D-0005,2026-12-31T19:00:38Z,Demo Reviewer,driver proposal,P-05,HIRE_DELAY_MONTHS RND 0 -> 1,approve,"sample review: N-02 rejected, it would double count December deals"
+D-0006,2026-12-31T19:00:38Z,Demo Reviewer,driver proposal,P-06,MKT_WEIGHT_OCT 1 -> 2; MKT_WEIGHT_NOV 2 -> 1,approve,"sample review: N-02 rejected, it would double count December deals"
+D-0007,2026-12-31T19:00:38Z,Demo Reviewer,driver proposal,P-07,FIXED US01-GA -> 364842,approve,"sample review: N-02 rejected, it would double count December deals"
+D-0008,2026-12-31T19:00:38Z,Demo Reviewer,driver proposal,P-08,FIXED US01-CORP -> 345586; FIXED UK01-CORP -> 87539; FIXED CA01-CORP -> 44185,reject,"sample review: N-02 rejected, it would double count December deals"
+C-0009,2026-12-31T19:01:19Z,Demo Reviewer,commentary,month:Corporate:4000,"November subscription revenue is $525,443 (2.4%) below budget because ARR is behind plan: ending ARR is $6,580,105 short",approve,sample review
+C-0010,2026-12-31T19:01:19Z,Demo Reviewer,commentary,ytd:Corporate:4000,"Year-to-date revenue is $2,696,332 (1.2%) below budget. It follows ARR: new logo ARR is $2.50M behind budget for the yea",approve,sample review
+C-0011,2026-12-31T19:01:19Z,Demo Reviewer,commentary,ytd:Corporate:M_ARR_NEW,"Year-to-date new logo ARR is $2,504,156 (14.7%) below budget. Northwind had 79 ramped account executives in November aga",approve,sample review
+C-0012,2026-12-31T19:01:19Z,Demo Reviewer,commentary,month:Corporate:M_ARR_EXPANSION,"November expansion ARR is $741,924 (21%) above budget. Uplifts land on renewal dates and November had more renewals than",approve,sample review
+C-0013,2026-12-31T19:01:19Z,Demo Reviewer,commentary,month:Corporate:M_ARR_CHURN,"November churned ARR is $1,147,300 (84.9%) above budget. Most of it is C00101, which did not renew after it was acquired",approve,sample review
+C-0014,2026-12-31T19:01:19Z,Demo Reviewer,commentary,ytd:Corporate:M_ARR_CHURN,"Year-to-date churned ARR is $3,990,166 (28.8%) above budget. Churn has run above the 0.52% a month in the budget all yea",approve,sample review
+C-0015,2026-12-31T19:01:19Z,Demo Reviewer,commentary,month:Corporate:M_ARR_END,"Ending ARR for November is $6,580,105 (2.5%) below budget: new logo ARR behind plan and churn above it all year, includi",approve,sample review
+C-0016,2026-12-31T19:01:19Z,Demo Reviewer,commentary,month:Marketing:6400,"November marketing programs are $1,240,701 (51.2%) below budget because the fall customer event ran in October, as in pr",approve,sample review
+C-0017,2026-12-31T19:01:19Z,Demo Reviewer,commentary,month:R&D:6000,"November R&D salaries are $567,794 (11.5%) below budget. At budget rates the gap is $438,921, from engineering hiring ru",approve,sample review
+C-0018,2026-12-31T19:01:19Z,Demo Reviewer,commentary,ytd:R&D:6000,"Year-to-date R&D salaries are $2,425,050 (4.8%) below budget: $1,877,520 at budget rates because reqs keep starting late",approve,sample review
+C-0019,2026-12-31T19:01:19Z,Demo Reviewer,commentary,full_year:R&D:NET,"R&D's FY26 outlook net cost is $3.63M (5.1%) below budget, the one department over threshold: $2.86M at budget rates fro",approve,sample review

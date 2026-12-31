@@ -1,0 +1,9 @@
+note_id,date,level,account,author_role,note
+N-01,2026-11-30,Corporate - US01,M_ARR_CHURN,VP Customer Success,"Customer C00101 did not renew when its term ended Nov 29; $1,046,917 of ARR churned. It was acquired and moved to the buyer's platform, so it is a one-off, not a trend."
+N-02,2026-12-02,Sales - all entities,M_ARR_NEW,CRO,"Please add the December stage 3+ pipeline ($477,310 of ARR in the CRM export) to the December forecast on top of the normal run rate."
+N-03,2026-12-01,R&D - all entities,6000,VP Engineering,"Engineering hiring keeps landing about a month later than planned. Only 1 of the 3 new November roles started (backfills landed on time), and the rest moved out. Recruiting expects the open reqs to start roughly one month after the dates now in the roster."
+N-04,2026-11-05,Marketing - all entities,6400,VP Marketing,"The fall customer event ran in October, as in prior years; the budget had it in November. From 2027 the calendar stays March, June and October."
+N-05,2026-11-24,Corporate - US01,4000,Treasurer,"Customer C00005 paid its $4,037,049 invoice due Aug 14 on Nov 23. Cash timing only; revenue was recognized as normal."
+N-06,2026-11-27,G&A - US01,6900,Controller,"Customer C00327 has defaulted on two invoices totalling $364,842. We will book a full bad debt reserve in December."
+N-07,2026-11-15,Corporate - US01,5000,VP Infrastructure,"The annual cloud commit prepayment (15% of a year's hosting) is due in January again. It is a prepayment drawn down through the year, not extra hosting expense."
+N-08,2026-10-22,G&A - US01,6900,Controller,"Vendor bill B002581 ($190,328) was paid twice, on Oct 16 and Oct 20. Recovery requested; no expense impact."

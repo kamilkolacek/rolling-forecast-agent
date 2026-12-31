@@ -1,0 +1,11 @@
+file,rows,periods,sum_all_cells
+GL USD,31,12,378985227
+GL GBP,31,12,71638673.8
+GL CAD,31,12,64573819.9
+Metrics USD,51,12,6714923159
+FX rates,24,12,21.602748
+P&L Dec-2026 to Nov-2027,revenue,12,276685581
+P&L Dec-2026 to Nov-2027,cost_of_revenue,12,50822707
+P&L Dec-2026 to Nov-2027,gross_profit,12,225862874
+P&L Dec-2026 to Nov-2027,opex,12,175694652
+P&L Dec-2026 to Nov-2027,operating_income,12,50168222

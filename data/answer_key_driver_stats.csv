@@ -1,0 +1,6 @@
+driver_code,trailing_6m,rf_oct26_value,reference_value,rule
+CHURN_RATE,0.005419,0.006,0.0054,"mean of Jun-Nov 2026 monthly values; rates to 0.01 pt, productivity to $1,000, seasonality-adjusted"
+CHURN_RATE incl. C00101,0.006107,0.006,,"mean of Jun-Nov 2026 monthly values; rates to 0.01 pt, productivity to $1,000, seasonality-adjusted"
+EXPANSION_RATE,0.013328,0.013,0.0133,"mean of Jun-Nov 2026 monthly values; rates to 0.01 pt, productivity to $1,000, seasonality-adjusted"
+CONTRACTION_RATE,5e-05,0.0001,0.0,"mean of Jun-Nov 2026 monthly values; rates to 0.01 pt, productivity to $1,000, seasonality-adjusted"
+NEW_ARR_PER_RAMPED_AE,11990.397975,15000.0,12000,"mean of Jun-Nov 2026 monthly values; rates to 0.01 pt, productivity to $1,000, seasonality-adjusted"
