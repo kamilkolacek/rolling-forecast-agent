@@ -23,7 +23,7 @@ That run matches the saved sample in [`examples/sample-run/2026-11/`](../example
 
 ## Notes on the figures
 
-- **Tie-out count.** The command line prints "64 of 64 data checks pass" and `tieout.md` says 66 of 66. Both are right: the extra two are the BvA FX check and the walk check. These documents use 66.
+- **Tie-out count.** The command line and `tieout.md` both report 66 of 66 checks: the 64 data checks that can stop a run, plus the BvA FX check and the walk check, which run once the forecast is built. These documents use 66.
 - **December hold-out.** The main README reports only December ending ARR (0.14% below Northwind's simulated December). The same answer key shows the components missing in opposite directions: new logo ARR 158% high, expansion 21% low and churn 49% high. The controls memo, board deck, dashboard and pitch deck show all four.
 - **Sample judgment.** The saved driver proposals and commentary were written in a Claude Code session that had seen the scope's reference answers, as the main README says, and the approvals are signed "Demo Reviewer". These documents present the judgment results as what good output looks like, not as a measured hit rate.
 - **No differences found.** Every figure in the main README, `forecast_memo.md` and the sample outputs that these documents use matches the fresh run.

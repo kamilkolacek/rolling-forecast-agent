@@ -92,7 +92,7 @@ Two cautions. The engine tests prove the code matches a reference built by a sep
 
 ## Notes on the sample
 
-The saved driver proposals and commentary in `examples/sample-run/` were written in a Claude Code session that had seen the scope's reference answers, as the repository's README says. They show what good output looks like, not how often the judgment step gets there unaided. The approvals are signed "Demo Reviewer". The command line reports "64 of 64 data checks", while `tieout.md` reports 66 of 66; the extra two are the BvA FX check and the walk check, so both are right.
+The saved driver proposals and commentary in `examples/sample-run/` were written in a Claude Code session that had seen the scope's reference answers, as the repository's README says. They show what good output looks like, not how often the judgment step gets there unaided. The approvals are signed "Demo Reviewer". The command line and `tieout.md` both report 66 of 66 checks: the 64 data checks plus the BvA FX check and the walk check.
 
 ## AI-specific risks
 

@@ -69,7 +69,7 @@ python3 -m rolling_forecast 2026-11 \
 You'll see:
 
 ```
-Tie-out: 64 of 64 data checks pass
+Tie-out: 66 of 66 checks pass
 
 RF Nov-26, Dec-2026 to Nov-2027: revenue $276,685,581, operating income $50,168,222
 Walk from RF Oct-26: -215,868 over 11 shared months
@@ -171,7 +171,7 @@ See [HUMAN_IN_THE_LOOP.md](HUMAN_IN_THE_LOOP.md) for every gate and what the age
 
 ## Tests
 
-70 tests with Python's built-in `unittest`, run with `python3 -m unittest discover tests -v`, one file per stage. The numbered ones follow the build plan:
+71 tests with Python's built-in `unittest`, run with `python3 -m unittest discover tests -v`, one file per stage. The numbered ones follow the build plan:
 
 1. All 66 tie-outs pass and match the answer key check by check, including the 17 ties to the cash agent's Northwind data and the 8 currency checks.
 2. Trailing driver statistics match to six decimals, with and without C00101.
@@ -184,7 +184,7 @@ See [HUMAN_IN_THE_LOOP.md](HUMAN_IN_THE_LOOP.md) for every gate and what the age
 9. Import files, exchange rates and control totals by currency match the answer keys; every row's level is a leaf level; a write to a locked version or to Nov-2026 or earlier is refused; the round-trip check passes on the same files and fails on a changed cell.
 10. Every CSV cell that starts with =, +, - or @ is escaped.
 
-Plus checks that the package never reads an answer key, that the approve step refuses a missing name, an undecided proposal, a stale old value or an unknown note, that rejected proposals never reach the engine, that the first run stops after the statistics, and that the saved sample run matches a fresh one.
+Plus checks that the package never reads an answer key, that the approve step refuses a missing name, an undecided proposal, a stale old value or an unknown note, that rejected proposals never reach the engine, that the first run stops after the statistics, that the saved sample run matches a fresh one, and that the command line prints the same tie-out count as `tieout.md`.
 
 ---
 

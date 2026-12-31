@@ -8,6 +8,10 @@ tagged yet; 0.1.0 below is the proposed first release.
 
 ## [Unreleased]
 
+### Fixed
+
+- **Tie-out count:** a full run now prints the same count as `tieout.md` (66 of 66: the 64 data checks plus the BvA FX and walk checks), where it used to print 64 of 64 before the last two checks ran. A run with no driver decisions yet says that it has only the 64 data checks.
+
 ### Added
 
 - **Narrated video:** `media/Rolling Forecast Agent Step-by-Step Video.mp4`, a 2 min 33 s narrated walkthrough of the November sample run, linked from the README.
