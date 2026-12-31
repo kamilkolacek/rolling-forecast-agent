@@ -1,0 +1,7 @@
+output/
+__pycache__/
+*.pyc
+data/driver_decisions.csv
+data/drivers_rf_nov26_approved.csv
+data/commentary.csv
+data/approval_log.csv
