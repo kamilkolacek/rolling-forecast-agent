@@ -10,6 +10,7 @@ tagged yet; 0.1.0 below is the proposed first release.
 
 ### Added
 
+- **Narrated video:** `media/Rolling Forecast Agent Step-by-Step Video.mp4`, a 2 min 33 s narrated walkthrough of the November sample run, linked from the README.
 - **Client docs:** `client docs/` with an executive memo, a controls and risk memo, a board presentation, a rolling forecast dashboard, a client pitch deck and an overview guide, built from a fresh run on the sample data.
 
 ## [0.1.0] - 2026-12-31

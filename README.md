@@ -12,6 +12,12 @@ Part of a series of finance agents. All data is synthetic, for the fictional **N
 
 ---
 
+## Watch it run
+
+[**Rolling Forecast Agent Step-by-Step Video**](media/Rolling%20Forecast%20Agent%20Step-by-Step%20Video.mp4) (narrated, 2 min 33 s): the agent rolling Northwind's forecast forward after the November 2026 close, from the tie-out and the driver review to the person's approval, the forecast walk, the BvA commentary and the import files. The screens are mock-ups of the repo's sample data, every figure on screen comes from a fresh run of the sample, and the voice is Kokoro (Apache 2.0).
+
+---
+
 ## The problem
 
 Most FP&A teams rebuild the forecast every month by hand: copy actuals, nudge drivers, re-key headcount changes, then write commentary from scratch. Three things go wrong.
