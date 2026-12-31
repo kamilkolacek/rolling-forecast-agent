@@ -1,0 +1,8 @@
+entity,metric,rf_nov26_dec_2026,northwind_simulated_dec_2026,error_pct
+Consolidated,"ARR, end of month",261531476,261907046,-0.0014
+Consolidated,New logo ARR,1459200,565632,1.5798
+Consolidated,Expansion ARR,3431849,4335655,-0.2085
+Consolidated,Churned ARR,1393383,934255,0.4914
+US01,"ARR, end of month",194185945,194347488,-0.0008
+UK01,"ARR, end of month",43370711,43566094,-0.0045
+CA01,"ARR, end of month",23974820,23993464,-0.0008

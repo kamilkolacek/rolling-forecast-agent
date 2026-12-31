@@ -1,0 +1,4 @@
+entity,legal_name,currency,arr_share,rent_share
+US01,Northwind Cloud Inc.,USD,0.7,0.75
+UK01,Northwind Cloud Ltd.,GBP,0.2,0.15
+CA01,Northwind Cloud Canada ULC,CAD,0.1,0.1

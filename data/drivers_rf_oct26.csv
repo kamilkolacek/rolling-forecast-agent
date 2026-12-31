@@ -1,0 +1,77 @@
+driver_code,level,account,value,unit,from_period,to_period,note
+NEW_ARR_PER_RAMPED_AE,,M_ARR_NEW,15000,USD ARR a month,,,
+AE_RAMP_MONTHS,,M_RAMPED_AE,3,months,,,ramped from the 4th month after start
+SEAS_JAN,,M_ARR_NEW,0.83,index,,,Q4 carries 38% of new logo ARR
+SEAS_FEB,,M_ARR_NEW,0.83,index,,,Q4 carries 38% of new logo ARR
+SEAS_MAR,,M_ARR_NEW,0.83,index,,,Q4 carries 38% of new logo ARR
+SEAS_APR,,M_ARR_NEW,0.83,index,,,Q4 carries 38% of new logo ARR
+SEAS_MAY,,M_ARR_NEW,0.83,index,,,Q4 carries 38% of new logo ARR
+SEAS_JUN,,M_ARR_NEW,0.83,index,,,Q4 carries 38% of new logo ARR
+SEAS_JUL,,M_ARR_NEW,0.83,index,,,Q4 carries 38% of new logo ARR
+SEAS_AUG,,M_ARR_NEW,0.83,index,,,Q4 carries 38% of new logo ARR
+SEAS_SEP,,M_ARR_NEW,0.83,index,,,Q4 carries 38% of new logo ARR
+SEAS_OCT,,M_ARR_NEW,1.52,index,,,Q4 carries 38% of new logo ARR
+SEAS_NOV,,M_ARR_NEW,1.52,index,,,Q4 carries 38% of new logo ARR
+SEAS_DEC,,M_ARR_NEW,1.52,index,,,Q4 carries 38% of new logo ARR
+EXPANSION_RATE,,M_ARR_EXPANSION,0.013,share of beginning ARR a month,,,
+CONTRACTION_RATE,,M_ARR_CONTRACTION,0.0001,share of beginning ARR a month,,,
+CHURN_RATE,,M_ARR_CHURN,0.006,share of beginning ARR a month,,,
+HOSTING_PCT_ARR,,5000,0.01,share of beginning ARR a month (12% a year),,,
+SOFTWARE_PCT_ARR,,6200,0.00416667,share of beginning ARR a month (5% a year),,,
+MKT_PCT_ARR,,6400,0.00583333,share of beginning ARR a month (7% a year),,,
+ENTITY_SHARE_HOSTING,US01,5000,1,share of company total,,,all hosting is billed to US01
+ENTITY_SHARE_HOSTING,UK01,5000,0,share of company total,,,all hosting is billed to US01
+ENTITY_SHARE_HOSTING,CA01,5000,0,share of company total,,,all hosting is billed to US01
+ENTITY_SHARE_MARKETING,US01,6400,0.7,share of company total,,,arr_share
+ENTITY_SHARE_MARKETING,UK01,6400,0.2,share of company total,,,arr_share
+ENTITY_SHARE_MARKETING,CA01,6400,0.1,share of company total,,,arr_share
+ENTITY_SHARE_SOFTWARE,US01,6200,0.7,share of company total,,,arr_share
+ENTITY_SHARE_SOFTWARE,UK01,6200,0.2,share of company total,,,arr_share
+ENTITY_SHARE_SOFTWARE,CA01,6200,0.1,share of company total,,,arr_share
+ENTITY_SHARE_OTHER,US01,6900,0.7,share of company total,,,arr_share
+ENTITY_SHARE_OTHER,UK01,6900,0.2,share of company total,,,arr_share
+ENTITY_SHARE_OTHER,CA01,6900,0.1,share of company total,,,arr_share
+ENTITY_SHARE_COMMISSION,US01,6020,1,share of company total,,,commissions are paid by US01
+ENTITY_SHARE_COMMISSION,UK01,6020,0,share of company total,,,commissions are paid by US01
+ENTITY_SHARE_COMMISSION,CA01,6020,0,share of company total,,,commissions are paid by US01
+MKT_WEIGHT_JAN,,6400,1,weight,,,
+MKT_WEIGHT_FEB,,6400,1,weight,,,
+MKT_WEIGHT_MAR,,6400,2,weight,,,event month
+MKT_WEIGHT_APR,,6400,1,weight,,,
+MKT_WEIGHT_MAY,,6400,1,weight,,,
+MKT_WEIGHT_JUN,,6400,2,weight,,,event month
+MKT_WEIGHT_JUL,,6400,1,weight,,,
+MKT_WEIGHT_AUG,,6400,1,weight,,,
+MKT_WEIGHT_SEP,,6400,1,weight,,,
+MKT_WEIGHT_OCT,,6400,1,weight,,,
+MKT_WEIGHT_NOV,,6400,2,weight,,,event month
+MKT_WEIGHT_DEC,,6400,1,weight,,,
+OTHER_PCT_ARR,,6900,0.00333333,share of beginning ARR a month (4% a year),,,
+ALLOC_SOFTWARE,SALES,6200,0.15,share of company software,,,
+ALLOC_SOFTWARE,MKT,6200,0.08,share of company software,,,
+ALLOC_SOFTWARE,CS,6200,0.12,share of company software,,,
+ALLOC_SOFTWARE,RND,6200,0.45,share of company software,,,
+ALLOC_SOFTWARE,GA,6200,0.2,share of company software,,,
+ALLOC_OTHER,SALES,6900,0.25,share of company other operating expenses,,,
+ALLOC_OTHER,MKT,6900,0.1,share of company other operating expenses,,,
+ALLOC_OTHER,CS,6900,0.15,share of company other operating expenses,,,
+ALLOC_OTHER,RND,6900,0.25,share of company other operating expenses,,,
+ALLOC_OTHER,GA,6900,0.25,share of company other operating expenses,,,
+TAX_BEN_PCT,,6010,0.08,share of salaries,,,
+BONUS_PCT,,6030,0.06,"share of salaries, accrued monthly, paid in March",,,
+COMMISSION_PCT,,6020,0.1,share of new logo + expansion ARR,,,
+MERIT_PCT,,6000,0.035,salary increase on Apr 1,,,
+HIRE_DELAY_MONTHS,SALES,6000,0,months after planned start,,,
+HIRE_DELAY_MONTHS,MKT,6000,0,months after planned start,,,
+HIRE_DELAY_MONTHS,CS,6000,0,months after planned start,,,
+HIRE_DELAY_MONTHS,RND,6000,0,months after planned start,,,
+HIRE_DELAY_MONTHS,GA,6000,0,months after planned start,,,
+FIXED,US01-GA,6500,437500,USD a month,Nov-2026,Oct-2027,office leases ($7.0M a year in all)
+FIXED,UK01-GA,6500,87500,USD a month,Nov-2026,Oct-2027,office leases ($7.0M a year in all)
+FIXED,CA01-GA,6500,58333,USD a month,Nov-2026,Oct-2027,office leases ($7.0M a year in all)
+FIXED,US01-GA,6700,116250,USD a month,Nov-2026,Dec-2026,depreciation schedule
+FIXED,UK01-GA,6700,23250,USD a month,Nov-2026,Dec-2026,depreciation schedule
+FIXED,CA01-GA,6700,15500,USD a month,Nov-2026,Dec-2026,depreciation schedule
+FIXED,US01-GA,6700,127500,USD a month,Jan-2027,Oct-2027,depreciation schedule
+FIXED,UK01-GA,6700,25500,USD a month,Jan-2027,Oct-2027,depreciation schedule
+FIXED,CA01-GA,6700,17000,USD a month,Jan-2027,Oct-2027,depreciation schedule

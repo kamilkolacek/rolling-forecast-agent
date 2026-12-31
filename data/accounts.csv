@@ -1,0 +1,21 @@
+account_code,account_name,sheet,account_type,pl_line,favorable_when,cash_agent_category,uk_ca_priced_in
+4000,Subscription revenue,GL,Revenue,Revenue,higher,"customer collections (billed, not recognized)",USD
+5000,Cloud hosting,GL,Expense,Cost of revenue,lower,cloud_hosting (Jan commit prepay excluded),USD
+6000,Salaries,GL,Expense,Personnel,lower,payroll_net + withholding,local currency
+6010,Employer taxes and benefits,GL,Expense,Personnel,lower,payroll_taxes_benefits (employer share),local currency
+6020,Commissions,GL,Expense,Personnel,lower,commissions (paid the month after booking),USD
+6030,Bonus,GL,Expense,Personnel,lower,payroll bonus run in March,local currency
+6200,Software and subscriptions,GL,Expense,Non-personnel,lower,software_vendors,USD
+6400,Marketing programs,GL,Expense,Non-personnel,lower,marketing_programs,USD
+6500,Rent and facilities,GL,Expense,Non-personnel,lower,rent_facilities,USD
+6700,Depreciation,GL,Expense,Non-personnel,lower,none (capex is the cash side),USD
+6900,Other operating expenses,GL,Expense,Non-personnel,lower,other_ap,USD
+M_ARR_BEGIN,"ARR, beginning of month",Metrics,Metric,ARR bridge,higher,arr_monthly,USD
+M_ARR_NEW,New logo ARR,Metrics,Metric,ARR bridge,higher,contracts,USD
+M_ARR_EXPANSION,Expansion ARR,Metrics,Metric,ARR bridge,higher,contracts,USD
+M_ARR_CONTRACTION,Contraction ARR,Metrics,Metric,ARR bridge,lower,contracts,USD
+M_ARR_CHURN,Churned ARR,Metrics,Metric,ARR bridge,lower,contracts,USD
+M_ARR_END,"ARR, end of month",Metrics,Metric,ARR bridge,higher,arr_monthly,USD
+M_HC_END,"Headcount, end of month",Metrics,Metric,Headcount,none,none,USD
+M_HIRES,Hires starting in month,Metrics,Metric,Headcount,none,none,USD
+M_RAMPED_AE,Ramped account executives,Metrics,Metric,Headcount,none,none,USD

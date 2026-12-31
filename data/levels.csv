@@ -1,0 +1,23 @@
+level_code,level_name,parent_code,entity,department,pl_function
+TOTAL,Northwind Cloud,,,,Rollup
+US01,Northwind Cloud Inc. (US01),TOTAL,US01,,Rollup
+US01-CORP,Corporate - US01,US01,US01,CORP,Revenue and cost of revenue
+US01-SALES,Sales - US01,US01,US01,SALES,Sales and marketing
+US01-MKT,Marketing - US01,US01,US01,MKT,Sales and marketing
+US01-CS,Customer Success - US01,US01,US01,CS,Cost of revenue
+US01-RND,R&D - US01,US01,US01,RND,Research and development
+US01-GA,G&A - US01,US01,US01,GA,General and administrative
+UK01,Northwind Cloud Ltd. (UK01),TOTAL,UK01,,Rollup
+UK01-CORP,Corporate - UK01,UK01,UK01,CORP,Revenue and cost of revenue
+UK01-SALES,Sales - UK01,UK01,UK01,SALES,Sales and marketing
+UK01-MKT,Marketing - UK01,UK01,UK01,MKT,Sales and marketing
+UK01-CS,Customer Success - UK01,UK01,UK01,CS,Cost of revenue
+UK01-RND,R&D - UK01,UK01,UK01,RND,Research and development
+UK01-GA,G&A - UK01,UK01,UK01,GA,General and administrative
+CA01,Northwind Cloud Canada ULC (CA01),TOTAL,CA01,,Rollup
+CA01-CORP,Corporate - CA01,CA01,CA01,CORP,Revenue and cost of revenue
+CA01-SALES,Sales - CA01,CA01,CA01,SALES,Sales and marketing
+CA01-MKT,Marketing - CA01,CA01,CA01,MKT,Sales and marketing
+CA01-CS,Customer Success - CA01,CA01,CA01,CS,Cost of revenue
+CA01-RND,R&D - CA01,CA01,CA01,RND,Research and development
+CA01-GA,G&A - CA01,CA01,CA01,GA,General and administrative

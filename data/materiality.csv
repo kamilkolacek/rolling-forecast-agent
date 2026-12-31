@@ -1,0 +1,7 @@
+scope,account_group,abs_threshold_usd,pct_threshold,rule,note
+month,Revenue and ARR,250000,0.02,both,"account at Corporate level, current month vs budget"
+month,Expense,150000,0.1,both,"account by department, current month vs budget"
+ytd,Revenue and ARR,500000,0.01,both,year to date vs budget
+ytd,Expense,400000,0.03,both,"account by department, year to date vs budget"
+full_year,Department total,750000,0.02,both,"FY26 outlook (11 actual + 1 forecast) vs budget, every department total"
+forecast_change,Operating income,500000,0.0,abs,"RF Nov-26 vs RF Oct-26 for the 11 shared months, explain each step of the walk"
