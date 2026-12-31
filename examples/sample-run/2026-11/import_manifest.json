@@ -1,0 +1,135 @@
+{
+  "target_version": "RF Nov-26",
+  "actuals_through": "Nov-2026",
+  "periods": [
+    "Dec-2026",
+    "Jan-2027",
+    "Feb-2027",
+    "Mar-2027",
+    "Apr-2027",
+    "May-2027",
+    "Jun-2027",
+    "Jul-2027",
+    "Aug-2027",
+    "Sep-2027",
+    "Oct-2027",
+    "Nov-2027"
+  ],
+  "row_counts": {
+    "import_rf_nov26_gl.csv": 93,
+    "import_rf_nov26_metrics.csv": 51,
+    "import_rf_nov26_fx_rates.csv": 24,
+    "import_rf_nov26_assumptions.csv": 74
+  },
+  "level_currency": {
+    "Corporate - US01": "USD",
+    "Sales - US01": "USD",
+    "Marketing - US01": "USD",
+    "Customer Success - US01": "USD",
+    "R&D - US01": "USD",
+    "G&A - US01": "USD",
+    "Corporate - UK01": "GBP",
+    "Sales - UK01": "GBP",
+    "Marketing - UK01": "GBP",
+    "Customer Success - UK01": "GBP",
+    "R&D - UK01": "GBP",
+    "G&A - UK01": "GBP",
+    "Corporate - CA01": "CAD",
+    "Sales - CA01": "CAD",
+    "Marketing - CA01": "CAD",
+    "Customer Success - CA01": "CAD",
+    "R&D - CA01": "CAD",
+    "G&A - CA01": "CAD"
+  },
+  "control_totals": [
+    {
+      "file": "GL USD",
+      "rows": 31,
+      "periods": 12,
+      "sum_all_cells": 378985227
+    },
+    {
+      "file": "GL GBP",
+      "rows": 31,
+      "periods": 12,
+      "sum_all_cells": 71638673.8
+    },
+    {
+      "file": "GL CAD",
+      "rows": 31,
+      "periods": 12,
+      "sum_all_cells": 64573819.9
+    },
+    {
+      "file": "Metrics USD",
+      "rows": 51,
+      "periods": 12,
+      "sum_all_cells": 6714923159
+    },
+    {
+      "file": "FX rates",
+      "rows": 24,
+      "periods": 12,
+      "sum_all_cells": 21.602748
+    },
+    {
+      "file": "P&L Dec-2026 to Nov-2027",
+      "rows": "revenue",
+      "periods": 12,
+      "sum_all_cells": 276685581
+    },
+    {
+      "file": "P&L Dec-2026 to Nov-2027",
+      "rows": "cost_of_revenue",
+      "periods": 12,
+      "sum_all_cells": 50822707
+    },
+    {
+      "file": "P&L Dec-2026 to Nov-2027",
+      "rows": "gross_profit",
+      "periods": 12,
+      "sum_all_cells": 225862874
+    },
+    {
+      "file": "P&L Dec-2026 to Nov-2027",
+      "rows": "opex",
+      "periods": 12,
+      "sum_all_cells": 175694652
+    },
+    {
+      "file": "P&L Dec-2026 to Nov-2027",
+      "rows": "operating_income",
+      "periods": 12,
+      "sum_all_cells": 50168222
+    }
+  ],
+  "sha256": {
+    "import_rf_nov26_gl.csv": "25a175a51820329e9ac62f6df548cae47d96d1077b7b68884d248a10b38e9dd8",
+    "import_rf_nov26_metrics.csv": "a2272f525d71f13f42974f8c325b195c8f58084df580c851e58f301ad2638310",
+    "import_rf_nov26_fx_rates.csv": "1f3a8637d70e215e8b38d467328e8aed5850fafed8d2cdf582020c19c3babd3e",
+    "import_rf_nov26_assumptions.csv": "718daea9e99028c15fd62ea00fc29a6bd8a695404a147d9fe7a0090fd564d15f"
+  },
+  "approval_ids": [
+    "C-0009",
+    "C-0010",
+    "C-0011",
+    "C-0012",
+    "C-0013",
+    "C-0014",
+    "C-0015",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0019",
+    "D-0001",
+    "D-0002",
+    "D-0003",
+    "D-0004",
+    "D-0005",
+    "D-0006",
+    "D-0007",
+    "D-0008"
+  ],
+  "loaded_by_agent": false,
+  "note": "Prepared for review. A person checks these totals and loads the files into Adaptive; the agent never connects to it."
+}
