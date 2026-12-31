@@ -199,6 +199,12 @@ Northwind ends November 2026 with $258.0M of ARR, 960 customers and 730 employee
 
 ---
 
+## Client docs
+
+[`client docs/`](client%20docs/) holds consulting materials built from a fresh run of the agent on its sample data, each as a PDF: an executive memo to the CFO, a controls and risk memo, a board presentation, a two-page rolling forecast dashboard, a client pitch deck with a 4-week pilot, and an overview and instructions guide. The decks are also editable PowerPoint.
+
+---
+
 ## License
 
 [MIT](LICENSE). Synthetic data only: don't commit real company data, see [SECURITY.md](SECURITY.md).
