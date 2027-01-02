@@ -79,8 +79,8 @@ def monthly_run(close, out_root=OUTPUT_DIR, decisions_path=DECISIONS_FILE, comme
     title = f"Tie-out, close of {month_label(plan.close)}"
     (out / "tieout.md").write_text(tieout_markdown(checks, title), encoding="utf-8")
     bad = failures(checks)
-    say(f"Tie-out: {len(checks) - len(bad)} of {len(checks)} data checks pass")
     if bad:
+        say(f"Tie-out: {len(checks) - len(bad)} of {len(checks)} data checks pass")
         for c in bad:
             say(f"  FAIL {c['check']}: expected {c['expected']}, got {c['got']}")
         say("Stopping: fix the data before forecasting.")
@@ -93,6 +93,8 @@ def monthly_run(close, out_root=OUTPUT_DIR, decisions_path=DECISIONS_FILE, comme
 
     # ---- approved driver changes
     if not Path(decisions_path).exists():
+        # The BvA FX check and the walk check need the forecast, so this run has only the data checks.
+        say(f"Tie-out: {len(checks)} of {len(checks)} data checks pass; the BvA FX and walk checks run with the forecast")
         say(f"\nNo driver decisions in {shown(decisions_path)}. Next:")
         say(f"  1. In Claude Code, run /driver-review (writes {shown(out / 'driver_proposals.csv')}).")
         say(f"  2. python3 -m rolling_forecast effects {shown(out / 'driver_proposals.csv')}")
@@ -169,6 +171,11 @@ def monthly_run(close, out_root=OUTPUT_DIR, decisions_path=DECISIONS_FILE, comme
     (out / "forecast_memo.md").write_text(memo, encoding="utf-8")
     write_run_log(out, plan, decisions_path, commentary_path if comments else None, manifest)
 
+    # One count for the whole tie-out, the same as tieout.md: the data checks plus the BvA FX and walk checks.
+    late_bad = failures(checks)
+    say(f"Tie-out: {len(checks) - len(late_bad)} of {len(checks)} checks pass")
+    for c in late_bad:
+        say(f"  FAIL {c['check']}: expected {c['expected']}, got {c['got']}")
     pl = next(c for c in manifest["control_totals"] if c["rows"] == "operating_income")
     rev = next(c for c in manifest["control_totals"] if c["rows"] == "revenue")
     say(f"\n{plan.new['version']}, {manifest['periods'][0]} to {manifest['periods'][-1]}: revenue ${rev['sum_all_cells']:,}, "

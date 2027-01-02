@@ -152,5 +152,26 @@ class TestFirstRunStops(unittest.TestCase):
         self.assertEqual(written, ["driver_stats.csv", "tieout.md"])
 
 
+class TestTieoutCountMatches(unittest.TestCase):
+    def test_printed_count_is_the_tieout_file_count(self):
+        """The command line and tieout.md report the same tie-out count (66 on the sample)."""
+        import contextlib
+        import io
+        import re
+        from rolling_forecast.__main__ import monthly_run
+        from tests.helpers import COMMENTARY
+        tmp = Path(tempfile.mkdtemp())
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            code, _ = monthly_run("2026-11", tmp, DECISIONS, COMMENTARY)
+        self.assertEqual(code, 0)
+        printed = re.search(r"Tie-out: (\d+) of (\d+) checks pass", buf.getvalue())
+        in_file = re.search(r"(\d+) of (\d+) checks pass", (tmp / "2026-11" / "tieout.md").read_text())
+        self.assertIsNotNone(printed)
+        self.assertEqual(printed.groups(), in_file.groups())
+        self.assertEqual(printed.groups(), ("66", "66"))
+        self.assertEqual(buf.getvalue().count("Tie-out:"), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
